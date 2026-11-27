@@ -2,7 +2,6 @@
 
 ORVA is a web app that connects drivers who need roadside help with nearby mechanics. It has three roles (user, mechanic, admin), service requests, and a chat between users and mechanics.
 
-It is a solo project by Salma Ashraf, built in November–December 2025.
 
 > **Status: unfinished prototype.** It has not been tested end to end, and some parts don't work together yet (see [Known issues](#known-issues)).
 
